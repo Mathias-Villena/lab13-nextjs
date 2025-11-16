@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1763239627462",
+    "name": "Chamo",
+    "email": "chamo.maduro@tecsup.edu.pe",
+    "passwordHash": "$2a$10$DPibiK6fQr.6TerPERtZW.ellgMWA2XiZcWXxI6soUZKVczpN8a/i",
+    "failedAttempts": 0,
+    "lockUntil": null
+  },
+  {
+    "id": "1763265100491",
+    "name": "PEPITO",
+    "email": "PEPITO@GMAIL.COM",
+    "passwordHash": "$2a$10$TKcmHjK06srwN0z4VdC7/.QC4wNkYCHZY.1nbq0WvWOht49B0LriW",
+    "failedAttempts": 0,
+    "lockUntil": null
+  }
+]
